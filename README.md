@@ -4,7 +4,7 @@ A garden story for one or two players on a shared keyboard. Over six visits, Mar
 
 ![Every Stem Teaches Me title screen with Martha and Luz in the garden](docs/screenshots/cover.jpg)
 
-**[Play the free demo](https://kixkiz45.github.io/every-stem-teaches-me-demo/)** · [Full game gallery](#inside-the-game) · [How the demo works](#how-the-demo-works)
+**[Play the free demo](https://kixkiz45.github.io/Every-Stem-Teaches-Me-Demo/)** · [Full game gallery](#inside-the-game) · [How the demo works](#how-the-demo-works)
 
 The demo is a short solo adaptation of the first visit. Choose what to do with a chipped cup, select two flowers to swap them, then tie the bouquet. Play again to see how the other choice changes the clues. The six-visit game and shared keyboard mode are in the private build.
 
