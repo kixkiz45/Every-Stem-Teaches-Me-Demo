@@ -10,7 +10,7 @@ The demo is a short solo adaptation of the first visit. Choose what to do with a
 
 ## Why I built it
 
-Studying psychology, especially social psychology, got me interested in how easily we can misread someone we know well. I wanted to explore that through a game two generations could play together.
+My studies in social psychology made me curious about how easily two generations can misread each other, even in a close family. I designed Every Stem Teaches Me to support older adults as they navigate aging and stay connected with younger family members. The shared puzzles give both players a reason to slow down, ask questions and see a familiar story from someone else’s perspective.
 
 In the first visit, Martha has kept a chipped cup that Luz used as a child. Luz is surprised. She thought her grandmother only kept perfect things. Do you put the cup in the window or give it a new handle?
 
